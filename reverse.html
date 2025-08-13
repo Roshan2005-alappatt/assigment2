@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reverse a String</title>
+</head>
+<body>
+
+  <h2>Reverse a String</h2>
+  <input type="text" id="userInput" placeholder="Enter your string">
+  <button onclick="reverseString()">Reverse</button>
+
+  <p><strong>Reversed String:</strong> <span id="result"></span></p>
+
+  <script>
+    function reverseString() {
+      // Get input from the user
+      var input = document.getElementById("userInput").value;
+
+      // Reverse the string
+      var reversed = input.split("").reverse().join("");
+
+      // Display the result
+      document.getElementById("result").textContent = reversed;
+    }
+  </script>
+
+</body>
+</html>

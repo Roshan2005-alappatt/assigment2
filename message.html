@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Greeting with Template Literals</title>
+</head>
+<body>
+
+  <h2>Greeting Message</h2>
+
+  <label for="nameInput">Enter your name:</label><br>
+  <input type="text" id="nameInput" placeholder="Your name here" /><br><br>
+
+  <button onclick="showGreeting()">Greet Me</button>
+
+  <p id="greeting"></p>
+
+  <script>
+    function showGreeting() {
+      const name = document.getElementById("nameInput").value.trim();
+
+      // If input is empty, show a default message
+      if (!name) {
+        document.getElementById("greeting").textContent = "Please enter your name!";
+        return;
+      }
+
+      // Using template literals to create the greeting message
+      const msg = `Hello ${name}, welcome!`;
+
+      // Display the message on the page
+      document.getElementById("greeting").textContent = msg;
+    }
+  </script>
+
+</body>
+</html>
